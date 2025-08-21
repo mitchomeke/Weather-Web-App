@@ -2,7 +2,7 @@ import "./Page.css";
 import search from "./assets/search-icon-png-9-removebg-preview.png";
 import {useState} from "react";
 function Page(){
-    const API_KEY = "NJS555GB84SKF85FHN9MFY5AC";
+    const API_KEY = "YOUR_API_KEY";
     const [weatherTab, setweatherTab] = useState(false);
     const [fade, setFade] = useState(false);
     const [refresh, showRefresh] = useState(false);
@@ -53,8 +53,8 @@ function Page(){
                         <span>{details.days[0].temp}</span>
                         <span>{details.days[0].conditions}</span>
                         <img
-                        width={50}
-                        height={50}
+                        width={10}
+                        height={10}
                         src={
                             details.days[0].conditions === "Sunny"
                             ? "/assets/9-90687_sunny-clipart-the-cliparts-3-clipartbarn-weather-symbols-for-sunny-removebg-preview.png"
