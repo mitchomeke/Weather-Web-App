@@ -1,0 +1,28 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+/src/search-icon-png-9-removebg-preview.png
+/src/assets/search-icon-png-9-removebg-preview.png
+/src/assets/9-90687_sunny-clipart-the-cliparts-3-clipartbarn-weather-symbols-for-sunny-removebg-preview.png
+/src/assets/470-4703257_black-and-white-overcast-cloud-cloudy-clipart-hd-removebg-preview.png
